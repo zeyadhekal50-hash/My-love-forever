@@ -69,25 +69,8 @@
             </p>
         </div>
     </div>
-                               <!-- VIDEOS SLIDER SECTION -->
-        <section class="space-y-3">
-            <div class="flex items-center justify-between text-xs text-zinc-400 px-1">
-                <span class="flex items-center gap-1 font-semibold text-rose-300">
-                    <i data-lucide="video" class="w-4 h-4 text-rose-500"></i>
-                    فيديوهات ذكرياتنا 🎥
-                </span>
-                <!-- أزرار التنقل واضحة وبارزة -->
-                <div class="flex gap-2">
-                    <button onclick="prevVideo()" class="px-3 py-1 rounded-lg bg-rose-600/30 border border-rose-500/40 text-rose-200 text-xs font-bold hover:bg-rose-600 hover:text-white transition">
-                        ← السابق
-                    </button>
-                    <button onclick="nextVideo()" class="px-3 py-1 rounded-lg bg-rose-600/30 border border-rose-500/40 text-rose-200 text-xs font-bold hover:bg-rose-600 hover:text-white transition">
-                        التالي →
-                    </button>
-                </div>
-            </div>
             
-                            <!-- VIDEOS SLIDER SECTION -->
+                                    <!-- VIDEOS SLIDER SECTION (9 VIDEOS) -->
         <section class="space-y-3">
             <div class="flex items-center justify-between text-xs text-zinc-400 px-1">
                 <span class="flex items-center gap-1 font-semibold text-rose-300">
@@ -124,9 +107,18 @@
                     <video class="video-slide w-full h-full object-contain bg-black hidden" controls playsinline>
                         <source src="video6.mp4" type="video/mp4">
                     </video>
+                    <video class="video-slide w-full h-full object-contain bg-black hidden" controls playsinline>
+                        <source src="video7.mp4" type="video/mp4">
+                    </video>
+                    <video class="video-slide w-full h-full object-contain bg-black hidden" controls playsinline>
+                        <source src="video8.mp4" type="video/mp4">
+                    </video>
+                    <video class="video-slide w-full h-full object-contain bg-black hidden" controls playsinline>
+                        <source src="video9.mp4" type="video/mp4">
+                    </video>
                 </div>
                 <div class="p-2 text-center">
-                    <span id="video-caption" class="text-xs font-semibold text-rose-200">أحلى اللحظات سوا 🎬 (1 / 6)</span>
+                    <span id="video-caption" class="text-xs font-semibold text-rose-200">أحلى اللحظات سوا 🎬 (1 / 9)</span>
                 </div>
             </div>
         </section>
@@ -272,6 +264,30 @@
                     </div>
                 </div>
             </div>
+                            <div class="glass-card rounded-2xl overflow-hidden border border-rose-500/20">
+                    <div class="relative h-72 bg-zinc-950 flex items-center justify-center">
+                        <img src="photo4.jpg" alt="ذكرياتنا 4" class="w-full h-full object-cover" />
+                        <div class="absolute bottom-3 right-3 left-3 text-right bg-black/50 backdrop-blur-sm p-2 rounded-xl">
+                            <span class="text-xs font-semibold text-rose-200 block">أجمل صدفة في عمري 🌸</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="glass-card rounded-2xl overflow-hidden border border-rose-500/20">
+                    <div class="relative h-72 bg-zinc-950 flex items-center justify-center">
+                        <img src="photo5.jpg" alt="ذكرياتنا 5" class="w-full h-full object-cover" />
+                        <div class="absolute bottom-3 right-3 left-3 text-right bg-black/50 backdrop-blur-sm p-2 rounded-xl">
+                            <span class="text-xs font-semibold text-rose-200 block">وجودك أمان وطمأنينة 💖</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="glass-card rounded-2xl overflow-hidden border border-rose-500/20">
+                    <div class="relative h-72 bg-zinc-950 flex items-center justify-center">
+                        <img src="photo6.jpg" alt="ذكرياتنا 6" class="w-full h-full object-cover" />
+                        <div class="absolute bottom-3 right-3 left-3 text-right bg-black/50 backdrop-blur-sm p-2 rounded-xl">
+                            <span class="text-xs font-semibold text-rose-200 block">حكايتنا اللي مش هتخلص ✨</span>
+                        </div>
+                    </div>
+                </div>
         </section>
 
 
@@ -316,15 +332,17 @@
 
                 let currentVideoIndex = 0;
         const videos = document.querySelectorAll('.video-slide');
-        const captions = [
-            "أحلى اللحظات سوا 🎬 (1 / 6)",
-            "ضحكتك بالدنيا كلها ✨ (2 / 6)",
-            "ذكرياتنا الجميلة ❤️ (3 / 6)",
-            "أجمل صدفة في عمري 🌸 (4 / 6)",
-            "مع بعض للأبد 🌹 (5 / 6)",
-            "حكايتنا مع بعض 💖 (6 / 6)"
+                const captions = [
+            "أحلى اللحظات سوا 🎬 (1 / 9)",
+            "ضحكتك بالدنيا كلها ✨ (2 / 9)",
+            "ذكرياتنا الجميلة ❤️ (3 / 9)",
+            "أجمل صدفة في عمري 🌸 (4 / 9)",
+            "مع بعض للأبد 🌹 (5 / 9)",
+            "حكايتنا مع بعض 💖 (6 / 9)",
+            "كل لحظة بيكي أحلى 🥰 (7 / 9)",
+            "دنيتي كلها في عيونك 💫 (8 / 9)",
+            "ربنا يخليكي ليا دايماً ❤️ (9 / 9)"
         ];
-
         function showVideo(index) {
             videos.forEach((video, i) => {
                 video.pause(); // بيوقف الفيديو القديم لما تقلب لغيره
