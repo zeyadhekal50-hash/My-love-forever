@@ -216,6 +216,22 @@
                 </div>
             </div>
         </section>
+                        <!-- الرسالة الثالثة -->
+                <div onclick="openLetter(3)" class="glass-card hover:border-rose-500/40 rounded-2xl p-5 text-center cursor-pointer transition transform hover:-translate-y-1 active:scale-95 group flex flex-col items-center justify-center space-y-2">
+                    <div class="w-10 h-10 rounded-full bg-rose-500/10 border border-rose-500/30 flex items-center justify-center text-rose-400 group-hover:bg-rose-500 group-hover:text-white transition duration-300">
+                        <i data-lucide="sparkles" class="w-5 h-5"></i>
+                    </div>
+                    <span class="text-xs font-semibold text-rose-200">لما توحشيني 🥺❤️</span>
+                </div>
+
+                <!-- الرسالة الرابعة -->
+                <div onclick="openLetter(4)" class="glass-card hover:border-rose-500/40 rounded-2xl p-5 text-center cursor-pointer transition transform hover:-translate-y-1 active:scale-95 group flex flex-col items-center justify-center space-y-2">
+                    <div class="w-10 h-10 rounded-full bg-rose-500/10 border border-rose-500/30 flex items-center justify-center text-rose-400 group-hover:bg-rose-500 group-hover:text-white transition duration-300">
+                        <i data-lucide="heart" class="w-5 h-5"></i>
+                    </div>
+                    <span class="text-xs font-semibold text-rose-200">دنيتي كلها 🌍💖</span>
+                </div>
+
 
                 <!-- PHOTO GALLERY -->
         <section class="space-y-3">
@@ -339,9 +355,11 @@
 
     <script>
         const CONFIG = { passcode: "2192026", startDate: "2026-09-21T06:00:00" };
-        const LETTERS = {
+                const LETTERS = {
             1: { title: "إنتي أجمل نعمة في حياتي 🌸", body: "من أول يوم عرفتك فيه وحياتي اتغيرت للأحسن يا بسملة. وجودك معايا بيطمني وبيديني طاقة أواجه أي حاجة." },
-            2: { title: "وعد مني ليكي 💍", body: "بوعدك إني هفضل دايماً جنبكي، أكون ليكي السند والأمان والضحكة اللي على وشك لأخر يوم في عمري يا ست البنات." }
+            2: { title: "وعد مني ليكي 💍", body: "بوعدك إني هفضل دايماً جنبكي، أكون ليكي السند والأمان والضحكة اللي على وشك لأخر يوم في عمري يا ست البنات." },
+            3: { title: "لما توحشيني 🥺❤️", body: "حتى لو المسافات أو الوقت شغلونا شوية، إنتي دايماً في بالي وقلبي. ضحكتك وصوتك قادرين يغيروا أي يوم عادي لرقص وفرحة ✨🌹" },
+            4: { title: "دنيتي كلها 🌍💖", body: "إنتي مش بس حبيبتي، إنتي بيتي وأماني وكل حاجة حلوة في دنيتي. ربنا يخليكي ليا ويديمك في حياتي دايماً يا بسملة 🥰❤️" }
         };
 
         function unlockSite(e) {
